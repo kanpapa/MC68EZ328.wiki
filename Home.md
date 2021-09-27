@@ -51,7 +51,7 @@ https://github.com/kanpapa/MC68EZ328/blob/main/Hardware/DragonOne_rev03.pdf
          |          |
 ```
 
-## 操作方法
+## How to operate 
 1. BOOTSTRAPスイッチを押しながら、RESETスイッチを押すとブートストラップモードになります。
 1. 9600bpsのシリアルターミナルでEnterを押すと"@"が表示されます。これがブートストラップモードのプロムプトです。
 1. ブートストラップモードの状態で、Bレコードという形式のファイルをアップロードすることにより、メモリへの書きこみや指定アドレスからの実行ができます。
@@ -61,7 +61,7 @@ DragonOneのページにガーバーデータは掲載されているのです�
 このため、勉強がてらこのサイトにある回路図とPCBパターンの画像から10x10cmに収まるようにKiCadで再設計してみることにしました。  
 なお、サイトにある回路図とPCBパターンは一致してないようで、PCBパターンを優先して回路図を起こしています。  
 
-## アプリケーション
+## Applications
 GitHubに掲載しています。
 
 * ブートストラップツール
@@ -70,16 +70,16 @@ GitHubに掲載しています。
 * BASIC
 * uClinux
 
-## 製作記事
+## Production Article
 きょうのかんぱぱにて製作記事を掲載しています。
 
 https://kanpapa.com/today/electronics/microcomputer/mc68ez328/
 
-## 謝辞
+## Acknowledgements
 テスターとしてご協力いただいています。ありがとうございます。
 
 tomi9（@tomi9tw）様
 
-## 利用上の注意
+## Cautions for use
 本サイトに掲載している回路、技術、プログラムなどは無保証です。  
 これらの利用によって発生したトラブルには責任を負いかねます。自己責任にてご利用ください。  
