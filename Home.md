@@ -36,7 +36,7 @@ MC68EZ328 SBC
 ## Schematics
 DragonOneのページに掲載されている回路図はやや曖昧なところがあり、そのままでは実装ができなかったため実験をしながら正しい回路図を起こしました。
 
-https://github.com/kanpapa/MC68EZ328/blob/main/Hardware/DragonOne_rev03.pdf
+https://github.com/kanpapa/MC68EZ328/blob/main/Hardware/DragonOne_rev02.pdf
 
 ## Memory Map
 
