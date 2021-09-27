@@ -20,7 +20,7 @@ MC68EZ328はCPUにブートストラップ機能を持っています。この�
 
 MC68EZ328 SBC
 
-![DragonOne_rev01_kicad.jpg](https://github.com/kanpapa/MC68EZ328/blob/main/Pictures/DragonOne_rev01_kicad.jpg)
+![dragonone_sbc_solder_pcb4.jpg](https://github.com/kanpapa/MC68EZ328/blob/main/Pictures/dragonone_sbc_solder_pcb4.jpg)
 
 ネットワーク拡張カード
 
